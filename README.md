@@ -1,2 +1,1 @@
-# fake-news-detection
-A simple machine learning demo for text classification
+# Fake News Classifier\nEducational TF-IDF and Logistic Regression demo using a tiny illustrative dataset; not a reliable fact-checker.\n\nRun: `pip install -r requirements.txt` then `streamlit run app.py`\n
